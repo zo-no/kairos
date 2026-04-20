@@ -1,0 +1,15 @@
+{
+  "name": "kairos",
+  "version": "1.0.0",
+  "description": "Speak at the right moment",
+  "bin": {
+    "kairos": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "bun build --compile --outfile dist/kairos src/index.ts",
+    "install-global": "bun build --compile --outfile ~/.bun/bin/kairos src/index.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
